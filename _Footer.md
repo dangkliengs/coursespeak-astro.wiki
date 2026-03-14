@@ -1,0 +1,3 @@
+[CourseSpeak.com](https://coursespeak.com) — 100% OFF Udemy Coupons, verified daily, trusted by 100,000+ learners worldwide. Built with Astro 6, React, Tailwind CSS, and a full admin dashboard. © 2026 CourseSpeak. All Rights Reserved.
+
+[Free Coupons](https://coursespeak.com/deals) | [Categories](https://coursespeak.com/categories) | [Popular](https://coursespeak.com/popular) | [Topics](https://coursespeak.com/topics) | [Blog](https://coursespeak.com/blog) | [Guide](https://coursespeak.com/udemy-coupons-guide) | [Contact](https://coursespeak.com/contact)
